@@ -12,7 +12,6 @@ I am an Industrial Electronics and Computer Engineer with a deep fascination for
 
 I thrive when faced with complex technical puzzles, especially within low-level systems where precision and resilience are key. Beyond the code and circuits, I value collaboration and am eager to join a forward-thinking team where I can contribute to long-term, innovative solutions. I'm always ready for the next challenge. **let's build something great together!**
 
-* **How to reach me:** [brunomandrecj@gmail.com](mailto:brunomandrecj@gmail.com)
 *  **Professional Network:** [linkedin.com/in/08brunoandre](https://www.linkedin.com/in/08brunoandre/)
 
 ---
